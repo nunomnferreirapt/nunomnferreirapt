@@ -16,6 +16,7 @@ I build growth engines: the systems that produce the revenue. For three years th
 **Personal tools**
 - [komoot-mcp](https://github.com/nunomnferreirapt/komoot-mcp) and [gravel-ride-plan](https://github.com/nunomnferreirapt/gravel-ride-plan): the same habit, off the clock.
 - [news-briefing-skill](https://github.com/nunomnferreirapt/news-briefing-skill): my news as one phone page, checked by Mistral, shaped by what I read.
+- [ask-model-skill](https://github.com/nunomnferreirapt/ask-model-skill): Mistral, Codex or a local model as a second pair of eyes on Claude's plans, read only.
 
 **How I work with AI**
 - Claude Code inside VS Code, where I work; GitHub holds the work, one repo per way of working, each with its own instructions file and memory, and a pull request when a change needs one.
